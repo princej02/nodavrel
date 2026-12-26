@@ -1,5 +1,7 @@
 # nodavrel
 
+**Live App:** [nodavrel.princej02-dev.workers.dev](https://nodavrel.princej02-dev.workers.dev/)
+
 **Adaptive breadboard circuit workbench** — a client-side dark-terminal training tool that procedurally generates 2D schematics tailored to your mastery profile, lets you build them on an interactive 30-row SVG breadboard, and validates your wiring via a **Union-Find (DSU) netlist graph matcher** (no SPICE required).
 
 ## Features
